@@ -1,0 +1,6 @@
+{
+  "name": "SOP 개정관리 웹앱",
+  "description": "여러 SOP의 개정 진행상태, 담당자, 완료기한, 현장 확인사항, 검토의견과 수정이력을 한곳에서 관리하는 개인용 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
